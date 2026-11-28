@@ -32,7 +32,7 @@ core.register_node("abriglass:stained_glass_hardware", {
 	paramtype2 = "color",
 	palette = palette,
 	sounds = default.node_sound_glass_defaults(),
-	preserve_metadata = function(pos, oldnode, oldmeta, drops)
+	preserve_metadata = function(_pos, oldnode, _oldmeta, drops)
 		if abriglass.glass_list[oldnode.param2 + 1] then
 			drops[1]:get_meta():set_string("description", S("@1 Glass", abriglass.glass_list[oldnode.param2 + 1][1]))
 		else
@@ -70,7 +70,7 @@ core.register_node("abriglass:glass_light_hardware", {
 	paramtype2 = "color",
 	palette = palette,
 	sounds = default.node_sound_glass_defaults(),
-	preserve_metadata = function(pos, oldnode, oldmeta, drops)
+	preserve_metadata = function(_pos, oldnode, _oldmeta, drops)
 		if abriglass.glass_list[oldnode.param2 + 1] then
 			drops[1]:get_meta():set_string("description", abriglass.glass_list[oldnode.param2 + 1][1] .. " glass light")
 		else

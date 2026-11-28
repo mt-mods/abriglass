@@ -158,7 +158,7 @@ for _, v in ipairs(hardware_colored_crafts_1) do
 	hcc_encoded_1[craft_encode(v.craft)] = v.item
 end
 
-local function hcc_1_func(itemstack, player, old_craft_grid, craft_inv)
+local function hcc_1_func(itemstack, _player, old_craft_grid, _craft_inv)
 	--return things we dont care about | check for the last item of each set since everything does stuff in order
 	if
 		itemstack:get_name() ~= "abriglass:stainedglass_pattern05"
