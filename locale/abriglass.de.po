@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-23 19:10-0500\n"
-"PO-Revision-Date: 2026-12-07 11:32+0000\n"
+"PO-Revision-Date: 2026-12-07 15:41+0000\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "abriglass/de/>\n"
 "Language: de\n"
@@ -96,11 +96,11 @@ msgstr "Bullauge"
 
 #: nodes.lua:150
 msgid "Dark"
-msgstr ""
+msgstr "Dunkles"
 
 #: nodes.lua:151
 msgid "White"
-msgstr "Weiße"
+msgstr "Weißes"
 
 #: nodes.lua:152
 msgid "Desert Brick"
