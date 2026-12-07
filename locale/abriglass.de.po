@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-23 19:10-0500\n"
-"PO-Revision-Date: 2026-12-01 20:46+0000\n"
+"PO-Revision-Date: 2026-12-07 00:55+0000\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "abriglass/de/>\n"
 "Language: de\n"
@@ -15,84 +15,84 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"Last-Translator: Wuzzy <Wuzzy@disroot.org>\n"
 "X-Generator: Weblate 2026.8.1\n"
 
 #: compatibility.lua:49 nodes.lua:37
 msgid "@1 Glass"
-msgstr ""
+msgstr "@1 Glas"
 
 #: compatibility.lua:102
 msgid "@1 Glass Light"
-msgstr ""
+msgstr "@1 Glasslicht"
 
 #: nodes.lua:5
 msgid "Darkened"
-msgstr ""
+msgstr "Verdunkeltes"
 
 #: nodes.lua:6
 msgid "Blue"
-msgstr ""
+msgstr "Blaues"
 
 #: nodes.lua:7
 msgid "Cyan"
-msgstr ""
+msgstr "Türkises"
 
 #: nodes.lua:8
 msgid "Green"
-msgstr ""
+msgstr "Grünes"
 
 #: nodes.lua:9
 msgid "Magenta"
-msgstr ""
+msgstr "Magenta"
 
 #: nodes.lua:10
 msgid "Orange"
-msgstr ""
+msgstr "Orange"
 
 #: nodes.lua:11
 msgid "Purple"
-msgstr ""
+msgstr "Lilanes"
 
 #: nodes.lua:12
 msgid "Red"
-msgstr ""
+msgstr "Rotes"
 
 #: nodes.lua:13
 msgid "Yellow"
-msgstr ""
+msgstr "Gelbes"
 
 #: nodes.lua:14
 msgid "Frosted"
-msgstr ""
+msgstr "Matt"
 
 #: nodes.lua:23 nodes.lua:39
 msgid "Hardware Glass"
-msgstr ""
+msgstr "Hartglas"
 
 #: nodes.lua:46
 msgid "Clear Glass"
-msgstr ""
+msgstr "Klarglas"
 
 #: nodes.lua:59
 msgid "Hardware Glass Light"
-msgstr ""
+msgstr "Hartglaslicht"
 
 #: nodes.lua:84 nodes.lua:85 nodes.lua:86 nodes.lua:88 nodes.lua:90
 msgid "Stained Glass"
-msgstr ""
+msgstr "Buntglas"
 
 #: nodes.lua:87
 msgid "Cage Glass"
-msgstr ""
+msgstr "Käfigglas"
 
 #: nodes.lua:89
 msgid "Stained Glass Cross"
-msgstr ""
+msgstr "Buntglaskreuz"
 
 #: nodes.lua:123
 msgid "Porthole"
-msgstr ""
+msgstr "Bullauge"
 
 #: nodes.lua:150
 msgid "Dark"
@@ -100,36 +100,36 @@ msgstr ""
 
 #: nodes.lua:151
 msgid "White"
-msgstr ""
+msgstr "Weißes"
 
 #: nodes.lua:152
 msgid "Desert Brick"
-msgstr ""
+msgstr "Wüstenziegel"
 
 #: nodes.lua:153
 msgid "Stone Brick"
-msgstr ""
+msgstr "Steinziegel"
 
 #: nodes.lua:154
 msgid "Sandstone Brick"
-msgstr ""
+msgstr "Sandsteinziegel"
 
 #: nodes.lua:164
 msgid "@1 One-Way Glass"
-msgstr ""
+msgstr "@1 Spiegelglas"
 
 #: nodes.lua:192
 msgid "Dark Block"
-msgstr ""
+msgstr "Dunkler Block"
 
 #: nodes.lua:200
 msgid "Pale Block"
-msgstr ""
+msgstr "Bleicher Block"
 
 #: nodes.lua:209
 msgid "Ghost Crystal"
-msgstr ""
+msgstr "Geistkristall"
 
 #: nodes.lua:225
 msgid "Hidden Light"
-msgstr ""
+msgstr "Verstecktes Licht"
