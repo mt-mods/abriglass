@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-23 19:10-0500\n"
-"PO-Revision-Date: 2026-12-07 05:55+0000\n"
+"PO-Revision-Date: 2026-12-07 11:32+0000\n"
 "Language-Team: German <https://translate.luanti.ch/projects/mt-mods/"
 "abriglass/de/>\n"
 "Language: de\n"
@@ -32,15 +32,15 @@ msgstr "Verdunkeltes"
 
 #: nodes.lua:6
 msgid "Blue"
-msgstr "Blaue"
+msgstr "Blaues"
 
 #: nodes.lua:7
 msgid "Cyan"
-msgstr "Türkise"
+msgstr "Türkises"
 
 #: nodes.lua:8
 msgid "Green"
-msgstr "Grüne"
+msgstr "Grünes"
 
 #: nodes.lua:9
 msgid "Magenta"
@@ -56,11 +56,11 @@ msgstr "Lilanes"
 
 #: nodes.lua:12
 msgid "Red"
-msgstr "Rote"
+msgstr "Rotes"
 
 #: nodes.lua:13
 msgid "Yellow"
-msgstr "Gelbe"
+msgstr "Gelbes"
 
 #: nodes.lua:14
 msgid "Frosted"
